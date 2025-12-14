@@ -1,111 +1,110 @@
-##Результаты работы 5-ти моделей.
+# Результаты работы 5-ти моделей машинного обучения
 
-#Классификация победетелей раунда CS:GO (CT/T)
+## Классификация победителей раунда CS:GO (CT/T)
 
-**KNN
-Baseline:
-sktlearn Accuracy: 76%, ROC-AUC 83% 
-implemented Accuracy: 77% (выборка 100)
+### KNN (K-Nearest Neighbors)
 
-Improved Baseline:
-sktlearn Accuracy: 87%, ROC-AUC 93%
-implemented Accuracy: 89% (выборка 100)
+| Версия | Реализация | Accuracy | ROC-AUC |
+|--------|------------|----------|----------|
+| **Baseline** | sklearn | 76% | 83% |
+| | implemented | 77% | - |
+| **Improved** | sklearn | 87% | 93% |
+| | implemented | 89% | - |
+
+### Логистическая регрессия
+
+| Версия | Реализация | Accuracy | ROC-AUC |
+|--------|------------|----------|----------|
+| **Baseline** | sklearn | 74.64% | 84.03% |
+| | implemented | 77% | 84.78% |
+| **Improved** | sklearn | 75.03% | 84.81% |
+| | implemented | 74.86% | 84.79% |
+
+### Решающее дерево
+
+| Версия | Реализация | Accuracy | ROC-AUC |
+|--------|------------|----------|----------|
+| **Baseline** | sklearn | 82.08% | 82.33% |
+| | implemented | 75.67% | 75.75% |
+| **Improved** | sklearn | 77.43% | 86.44% |
+| | implemented | 76.14% | 76.27% |
+
+### Случайный лес
+
+| Версия | Реализация | Accuracy | ROC-AUC |
+|--------|------------|----------|----------|
+| **Baseline** | sklearn | 87.72% | 95.03% |
+| | implemented | 75.72% | 83.67% |
+| **Improved** | sklearn | 82.91% | 91.33% |
+| | implemented | 76.07% | 84.33% |
+
+### Градиентный бустинг
+
+| Версия | Реализация | Accuracy | ROC-AUC |
+|--------|------------|----------|----------|
+| **Baseline** | sklearn | 76.16% | 86.35% |
+| | implemented | 73.14% | 82.98% |
+| **Improved** | sklearn | 77.48% | 87.51% |
+| | implemented | 74.08% | 84.44% |
+
+---
+
+## Регрессия (Предсказание цены квартиры в Дубае)
+
+### KNN (K-Nearest Neighbors)
+
+| Версия | Реализация | MAE | MAPE |
+|--------|------------|-----|------|
+| **Baseline** | sklearn | 665,711.92 | 43.83% |
+| | implemented | - | 43.83% |
+| **Improved** | sklearn | 604,541.02 | 31.61% |
+| | implemented | 604,541.02 | 31.61% |
+
+### Линейная регрессия
+
+| Версия | Реализация | MAE | MAPE |
+|--------|------------|-----|------|
+| **Baseline** | sklearn | 974,075.17 | 72.06% |
+| | implemented | 974,075.17 | 72.06% |
+| **Improved** | sklearn | 611,265.30 | 31.17% |
+| | Ridge | 611,171.08 | 31.17% |
+| | Lasso | 603,130.67 | 30.83% |
+| | implemented | 611,265.30 | 31.17% |
+
+### Решающее дерево
+
+| Версия | Реализация | MAE | MAPE |
+|--------|------------|-----|------|
+| **Baseline** | sklearn | 498,758.48 | 28.63% |
+| | implemented | 571,676.66 | 27.80% |
+| **Improved** | sklearn | 541,934.17 | 27.07% |
+| | implemented | 545,699.48 | 26.87% |
+
+### Случайный лес
+
+| Версия | Реализация | MAE | MAPE |
+|--------|------------|-----|------|
+| **Baseline** | sklearn | 463,162.42 | 23.90% |
+| | implemented | 485,037.31 | 23.99% |
+| **Improved** | sklearn | 453,718.89 | 21.12% |
+| | implemented | 456,427.43 | 21.15% |
+
+### Градиентный бустинг
+
+| Версия | Реализация | MAE | MAPE |
+|--------|------------|-----|------|
+| **Baseline** | sklearn | 480,506.98 | 27.44% |
+| | implemented | 740,693.17 | 38.28% |
+| **Improved** | sklearn | 435,558.01 | 19.05% |
+| | implemented | 500,338.03 | 21.62% |
+
+---
 
 
-**Логистическая регрессия
-Baseline:
-sktlearn Accuracy: 0.7464%
-sktlearn ROC-AUC: 0.8403 
-implemented Accuracy: 77% (выборка 100) 
-implemented ROC-AUC: 0.8478
+### Классификация
+- **Лучшая модель**: Случайный лес (sklearn) — Accuracy: 87.72%, ROC-AUC: 95.03%
+- Все модели показали хорошие результаты после улучшения baseline
 
-Improved Baseline:
-sktlearn Accuracy: 75.03% ROC-AUC 0.8481
-implemented Accuracy: 74.86% (выборка 100), ROC-AUC 0.8479
-
-
-**Решающее дерево
-Baseline:
-sktlearn Accuracy: 0.8208 ROC-AUC: 0.8233
-implemented Accuracy: 0.7567 ROC-AUC: 0.7575
-
-Improved Baseline:
-sktlearn Accuracy: 0.7743 ROC-AUC: 0.8644
-implemented Accuracy: 0.7614 ROC-AUC: 0.7627
-
-
-**Случайный лес
-Baseline
-sktlearn Accuracy: 0.8772 ROC-AUC: 0.9503 
-implemented Accuracy: 0.7572 ROC-AUC: 0.8367
-
-Improved Baseline
-sktlearn Accuracy: 0.8291 ROC-AUC: 0.9133 
-implemented Accuracy: 0.7607 ROC-AUC: 0.8433
-
-
-**Градиентный бустинг
-Baseline:
-sktlearn Accuracy: 0.7616 ROC-AUC: 0.8635 
-implemented Accuracy: 0.7314 ROC-AUC: 0.8298
-
-Improved Baseline:
-sktlearn Accuracy: 0.7748 ROC-AUC: 0.8751 
-implmented Accuracy: 0.7408 ROC-AUC: 0.8444
-
-
-
-#Регрессия (Предсказание цены квартиры в Дубае)
-
-**KNN
-Baseline:
-sktlearn MAE: 665711.92 MAPE: 43.83%
-implemented MAPE: 43.83%
-
-Improved Baseline:
-sktlearn MAE: 604541.02 MAPE: 31.61%
-implemented MAE: 604541.02 MAPE: 31.61%
-
-
-**Линейная регрессия
-Baseline:
-sktlearn MAE: 974075.17 MAPE: 72.06% 
-implemented MAE: 974075.17 MAPE: 72.06%
-
-Improved Baseline
-sktlearn MAE: 611265.30 MAPE: 31.17%
-
-Ridge Regression: MAE: 611171.08, MAPE: 31.17%
-Lasso Regression: MAE: 603130.67, MAPE: 30.83%
-implemented MAE: 611265.30 MAPE: 31.17%
-
-
-**Решающее дерево
-Baseline:
-sktlearn MAE: 498758.48 MAPE: 28.63%
-implemented MAE: 571676.66 MAPE: 27.80%
-
-
-Improved Baseline:
-sktlearn MAE: 541934.17 MAPE: 27.07%
-implemented MAE: 545699.48, MAPE: 26.87%
-
-
-**Случайный лес
-Baseline
-sktlearn MAE: 463162.42 MAPE: 23.90% 
-implemented MAE: 485037.31 MAPE: 23.99%
-
-Improved Baseline
-sktlearn MAE: 453718.89 MAPE: 21.12% 
-implemented MAE: 456427.43, MAPE: 21.15%
-
-
-**Градиентный бустинг
-Baseline
-sktlearn MAE: 480506.98 MAPE: 27.44% 
-implemented MAE: 740693.17 MAPE: 38.28%
-
-Improved Baseline
-sktlearn MAE: 435558.01 MAPE: 19.05% 
-implemented MAE: 500338.03 MAPE: 21.62%
+### Регрессия
+- **Лучшая модель**: Градиентный бустинг (sklearn) — MAE: 435,558.01, MAPE: 19.05%
+- Ансамблевые методы (Random Forest, Gradient Boosting) показали лучшие результаты
